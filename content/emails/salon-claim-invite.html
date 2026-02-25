@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            background-color: #f9fafb;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .header {
+            background: linear-gradient(to right, #f3e5f5 0%, #f9e7f0 100%);
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            color: #333;
+            font-size: 24px;
+        }
+        .header p {
+            margin: 5px 0 0 0;
+            color: #666;
+            font-size: 14px;
+        }
+        .content {
+            padding: 30px 20px;
+        }
+        .greeting {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .benefit-box {
+            background-color: #f9fafb;
+            border-left: 4px solid #d946ef;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .benefit-box h3 {
+            margin: 0 0 5px 0;
+            color: #333;
+            font-size: 14px;
+        }
+        .benefit-box p {
+            margin: 0;
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .features {
+            background-color: #fafbfc;
+            padding: 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        .features h3 {
+            margin: 0 0 15px 0;
+            color: #333;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .feature-list li {
+            padding: 8px 0;
+            color: #666;
+            font-size: 14px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        .feature-list li:before {
+            content: "✓ ";
+            color: #d946ef;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #d946ef;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            margin: 20px 0;
+        }
+        .cta-button:hover {
+            background-color: #c2259f;
+        }
+        .footer {
+            background-color: #f9fafb;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid #e5e7eb;
+        }
+        .footer p {
+            margin: 0;
+            color: #999;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💅 NailSalonMap</h1>
+            <p>The Nail Salon Directory That Actually Gets You In</p>
+        </div>
+
+        <div class="content">
+            <div class="greeting">
+                <p>Hi [SALON_NAME_OR_OWNER],</p>
+                <p>We'd love to feature <strong>[SALON_NAME]</strong> on NailSalonMap—the fastest-growing nail salon directory in [CITY], Ohio.</p>
+            </div>
+
+            <div class="benefit-box">
+                <h3>Why List Your Salon?</h3>
+                <p>Get in front of thousands of customers actively searching for nail salons in [CITY]. Our customers read reviews, check your hours, and book appointments—directly from your listing.</p>
+            </div>
+
+            <div class="features">
+                <h3>Free Listing Includes:</h3>
+                <ul class="feature-list">
+                    <li>Your salon name, location, hours, and services</li>
+                    <li>Customer reviews and ratings</li>
+                    <li>Photo gallery (up to 5 photos)</li>
+                    <li>Direct phone booking link</li>
+                    <li>Google Maps integration</li>
+                    <li>Basic analytics dashboard</li>
+                </ul>
+            </div>
+
+            <p style="color: #666; font-size: 14px;">It takes 2 minutes to claim your listing and be discoverable by customers. No credit card required.</p>
+
+            <center>
+                <a href="[CLAIM_URL]" class="cta-button">Claim Your Listing</a>
+            </center>
+
+            <div style="background-color: #e8f5e9; border: 1px solid #c8e6c9; border-radius: 4px; padding: 15px; margin: 20px 0;">
+                <p style="margin: 0; color: #2e7d32; font-size: 14px; font-weight: 600;">✨ Premium Option</p>
+                <p style="margin: 5px 0 0 0; color: #558b2f; font-size: 13px;">Featured placement, up to 20 photos, booking button, and review management for just $49/month. <a href="[PRICING_URL]" style="color: #d946ef;">Learn more</a></p>
+            </div>
+
+            <p style="color: #666; font-size: 14px; line-height: 1.6;">
+                NailSalonMap is currently operating in Cincinnati, Dayton, and Springfield, with plans to expand across Ohio and nationally. By listing now, you'll be featured as we grow.
+            </p>
+
+            <p style="color: #999; font-size: 13px;">
+                Questions? Reply to this email or contact us at <a href="mailto:hello@nailsalonmap.com" style="color: #d946ef;">hello@nailsalonmap.com</a>
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>
+                <strong>NailSalonMap</strong> • The Nail Salon Directory That Actually Gets You In<br>
+                <a href="https://nailsalonmap.com" style="color: #d946ef;">nailsalonmap.com</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
